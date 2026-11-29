@@ -2,11 +2,11 @@
   "$schema": "https://raw.githubusercontent.com/jetify-com/devbox/0.16.0/.schema/devbox.schema.json",
   "packages": {
     "kics":      "2.1.21",
-    "checkov":   "3.4.5",
+    "checkov":   "3.4.11",
     "hadolint":  "2.15.1",
     "trivy":     "0.76.2",
     "skopeo":    "1.25.2",
-    "infisical": "0.45.6",
+    "infisical": "0.45.14",
     "dive":      "0.13.1",
     "dockle": {
       "version":            "0.4.15",
@@ -17,7 +17,7 @@
     "eslint":                   "10.15.0",
     "kind":                     "0.33.0",
     "kubectl":                  "1.37.2",
-    "grype":                    "0.122.0"
+    "grype":                    "0.122.1"
   },
   "shell": {
     "init_hook": [
