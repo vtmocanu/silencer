@@ -515,56 +515,26 @@
         }
       }
     },
-    "skopeo@1.25.1": {
-      "last_modified": "2026-11-22T18:15:35Z",
-      "resolved": "github:NixOS/nixpkgs/619c39f6eac5d1ed6b8f073a9414baf7034b2356#skopeo",
+    "skopeo@1.25.2": {
+      "last_modified": "2026-11-23T13:34:36Z",
+      "resolved": "github:NixOS/nixpkgs/332be32d7d0c4a8958a51915e145e99171b16107#skopeo",
       "source": "devbox-search",
-      "version": "1.25.1",
+      "version": "1.25.2",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/g540a4gdmry7dylkw2zpl3dz92gb620i-skopeo-1.25.1",
+              "path": "/nix/store/s6c5vg80gwifgmqkgww17k34d3xg1lpd-skopeo-1.25.2",
               "default": true
             },
             {
               "name": "man",
-              "path": "/nix/store/hc0c18xzvadqd7c0h61cggan43adynsi-skopeo-1.25.1-man",
+              "path": "/nix/store/71l18bn2bh7mxvvpzslwb37ma5c9ajv2-skopeo-1.25.2-man",
               "default": true
             }
           ],
-          "store_path": "/nix/store/g540a4gdmry7dylkw2zpl3dz92gb620i-skopeo-1.25.1"
-        },
-        "aarch64-linux": {
-          "outputs": [
-            {
-              "name": "out",
-              "path": "/nix/store/nhp2c0lqpzn0753b3dif463j78h3zmdf-skopeo-1.25.1",
-              "default": true
-            },
-            {
-              "name": "man",
-              "path": "/nix/store/gwpmk0f0dnn7qgnlfgfjwzjri4hlip13-skopeo-1.25.1-man",
-              "default": true
-            }
-          ],
-          "store_path": "/nix/store/nhp2c0lqpzn0753b3dif463j78h3zmdf-skopeo-1.25.1"
-        },
-        "x86_64-linux": {
-          "outputs": [
-            {
-              "name": "out",
-              "path": "/nix/store/hh7gy1mj5704z88gdv4j1z5axnnwbjiq-skopeo-1.25.1",
-              "default": true
-            },
-            {
-              "name": "man",
-              "path": "/nix/store/7n7kli18rznpwba8ysj1gqgs49s9qcqr-skopeo-1.25.1-man",
-              "default": true
-            }
-          ],
-          "store_path": "/nix/store/hh7gy1mj5704z88gdv4j1z5axnnwbjiq-skopeo-1.25.1"
+          "store_path": "/nix/store/s6c5vg80gwifgmqkgww17k34d3xg1lpd-skopeo-1.25.2"
         }
       }
     },
