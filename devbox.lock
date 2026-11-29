@@ -1,53 +1,53 @@
 {
   "lockfile_version": "1",
   "packages": {
-    "checkov@3.4.5": {
-      "last_modified": "2026-11-22T18:15:35Z",
-      "resolved": "github:NixOS/nixpkgs/619c39f6eac5d1ed6b8f073a9414baf7034b2356#checkov",
+    "checkov@3.4.11": {
+      "last_modified": "2026-11-28T20:25:06Z",
+      "resolved": "github:NixOS/nixpkgs/9de57ddbd4f8f6001f08020a2db0187e2e499888#checkov",
       "source": "devbox-search",
-      "version": "3.4.5",
+      "version": "3.4.11",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/1zgm8qnaxhbnck8nzky8allk8cyvc20q-checkov-3.4.5",
+              "path": "/nix/store/3g84cha3q5fv9n4iyca28la78c20ia2r-checkov-3.4.11",
               "default": true
             },
             {
               "name": "dist",
-              "path": "/nix/store/cnf2fcq1ja0x33wnac32n0nkcga93cq4-checkov-3.4.5-dist"
+              "path": "/nix/store/3ahwpxz8xm9iqqx4n4qy2rcwikyq5c6g-checkov-3.4.11-dist"
             }
           ],
-          "store_path": "/nix/store/1zgm8qnaxhbnck8nzky8allk8cyvc20q-checkov-3.4.5"
+          "store_path": "/nix/store/3g84cha3q5fv9n4iyca28la78c20ia2r-checkov-3.4.11"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/v9gsy3w7wmfd8gpd841qg396jfg45wmj-checkov-3.4.5",
+              "path": "/nix/store/4y4jzygpk3mngbb1ks9a0q0j33sws07q-checkov-3.4.11",
               "default": true
             },
             {
               "name": "dist",
-              "path": "/nix/store/0s4csg2gq3k9d7vk77rgxw9mbwfrv877-checkov-3.4.5-dist"
+              "path": "/nix/store/p0mphp3qy5g0gvfkv1nv50a0n3iydh2m-checkov-3.4.11-dist"
             }
           ],
-          "store_path": "/nix/store/v9gsy3w7wmfd8gpd841qg396jfg45wmj-checkov-3.4.5"
+          "store_path": "/nix/store/4y4jzygpk3mngbb1ks9a0q0j33sws07q-checkov-3.4.11"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/yvxaslzcq1ybmzzvsm8iyfwr85vfbjn1-checkov-3.4.5",
+              "path": "/nix/store/0xpd5r7kwm39ix4zdbc4fpl35lb5x840-checkov-3.4.11",
               "default": true
             },
             {
               "name": "dist",
-              "path": "/nix/store/bqsbrd7lfr93n1jbccc9wjk0av7wia9c-checkov-3.4.5-dist"
+              "path": "/nix/store/ivjzfvnh5d1bbpan3yx5rpbgwkmh7flw-checkov-3.4.11-dist"
             }
           ],
-          "store_path": "/nix/store/yvxaslzcq1ybmzzvsm8iyfwr85vfbjn1-checkov-3.4.5"
+          "store_path": "/nix/store/0xpd5r7kwm39ix4zdbc4fpl35lb5x840-checkov-3.4.11"
         }
       }
     },
@@ -169,41 +169,41 @@
       "last_modified": "2026-01-19T00:39:23Z",
       "resolved": "github:NixOS/nixpkgs/bde09022887110deb780067364a0818e89258968?lastModified=1768783163&narHash=sha256-tLj4KcRDLakrlpvboTJDKsrp6z2XLwyQ4Zmo%2Bw8KsY4%3D"
     },
-    "grype@0.122.0": {
-      "last_modified": "2026-11-22T18:15:35Z",
-      "resolved": "github:NixOS/nixpkgs/619c39f6eac5d1ed6b8f073a9414baf7034b2356#grype",
+    "grype@0.122.1": {
+      "last_modified": "2026-11-28T20:25:06Z",
+      "resolved": "github:NixOS/nixpkgs/9de57ddbd4f8f6001f08020a2db0187e2e499888#grype",
       "source": "devbox-search",
-      "version": "0.122.0",
+      "version": "0.122.1",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/fqb4dk32gvcam64kxz3alixdfa3y8133-grype-0.122.0",
+              "path": "/nix/store/rnwqna269m1w596ag2kj3dlm04aijzpb-grype-0.122.1",
               "default": true
             }
           ],
-          "store_path": "/nix/store/fqb4dk32gvcam64kxz3alixdfa3y8133-grype-0.122.0"
+          "store_path": "/nix/store/rnwqna269m1w596ag2kj3dlm04aijzpb-grype-0.122.1"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/6sx6qr6nl3n4hfn4k12qhk2d7kjzrr1a-grype-0.122.0",
+              "path": "/nix/store/swb1arbk872s5g6vz04n98kkgmz8d9cn-grype-0.122.1",
               "default": true
             }
           ],
-          "store_path": "/nix/store/6sx6qr6nl3n4hfn4k12qhk2d7kjzrr1a-grype-0.122.0"
+          "store_path": "/nix/store/swb1arbk872s5g6vz04n98kkgmz8d9cn-grype-0.122.1"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/34rlragmzjbl0vrw3j0znwf4q29hp3qd-grype-0.122.0",
+              "path": "/nix/store/srpjq1qidlj1r9mlmm8ix5qkplacghp2-grype-0.122.1",
               "default": true
             }
           ],
-          "store_path": "/nix/store/34rlragmzjbl0vrw3j0znwf4q29hp3qd-grype-0.122.0"
+          "store_path": "/nix/store/srpjq1qidlj1r9mlmm8ix5qkplacghp2-grype-0.122.1"
         }
       }
     },
@@ -245,41 +245,41 @@
         }
       }
     },
-    "infisical@0.45.6": {
-      "last_modified": "2026-11-22T18:15:35Z",
-      "resolved": "github:NixOS/nixpkgs/619c39f6eac5d1ed6b8f073a9414baf7034b2356#infisical",
+    "infisical@0.45.14": {
+      "last_modified": "2026-11-28T20:25:06Z",
+      "resolved": "github:NixOS/nixpkgs/9de57ddbd4f8f6001f08020a2db0187e2e499888#infisical",
       "source": "devbox-search",
-      "version": "0.45.6",
+      "version": "0.45.14",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/bs91301hkz9xqik27s89b4ajg17jnwmc-infisical-0.45.6",
+              "path": "/nix/store/ws96q9vm8ikadyzw84vfc4f2xagb2aw8-infisical-0.45.14",
               "default": true
             }
           ],
-          "store_path": "/nix/store/bs91301hkz9xqik27s89b4ajg17jnwmc-infisical-0.45.6"
+          "store_path": "/nix/store/ws96q9vm8ikadyzw84vfc4f2xagb2aw8-infisical-0.45.14"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/pavgjnq5xvpjf90mj0xh3b2p0m9cmfnn-infisical-0.45.6",
+              "path": "/nix/store/cgkv04491bszmic5ssnv96xwkbkqq0lc-infisical-0.45.14",
               "default": true
             }
           ],
-          "store_path": "/nix/store/pavgjnq5xvpjf90mj0xh3b2p0m9cmfnn-infisical-0.45.6"
+          "store_path": "/nix/store/cgkv04491bszmic5ssnv96xwkbkqq0lc-infisical-0.45.14"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/x4qz8857zr40rbijbdhac62mybvcvh6p-infisical-0.45.6",
+              "path": "/nix/store/6kyxqzq21nmsg5jqsli5lx6p2qmfcfs6-infisical-0.45.14",
               "default": true
             }
           ],
-          "store_path": "/nix/store/x4qz8857zr40rbijbdhac62mybvcvh6p-infisical-0.45.6"
+          "store_path": "/nix/store/6kyxqzq21nmsg5jqsli5lx6p2qmfcfs6-infisical-0.45.14"
         }
       }
     },
