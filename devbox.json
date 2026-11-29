@@ -3,7 +3,7 @@
   "packages": {
     "kics":      "2.1.21",
     "checkov":   "3.4.5",
-    "hadolint":  "2.14.0",
+    "hadolint":  "2.15.1",
     "trivy":     "0.76.2",
     "skopeo":    "1.25.2",
     "infisical": "0.45.6",
