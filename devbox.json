@@ -5,7 +5,7 @@
     "checkov":   "3.4.5",
     "hadolint":  "2.14.0",
     "trivy":     "0.76.2",
-    "skopeo":    "1.25.1",
+    "skopeo":    "1.25.2",
     "infisical": "0.45.6",
     "dive":      "0.13.1",
     "dockle": {
