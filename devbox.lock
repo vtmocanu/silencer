@@ -1,53 +1,53 @@
 {
   "lockfile_version": "1",
   "packages": {
-    "checkov@3.4.11": {
-      "last_modified": "2026-11-28T20:25:06Z",
-      "resolved": "github:NixOS/nixpkgs/9de57ddbd4f8f6001f08020a2db0187e2e499888#checkov",
+    "checkov@3.4.14": {
+      "last_modified": "2026-12-03T14:10:04Z",
+      "resolved": "github:NixOS/nixpkgs/9166c1c574e359658c018c4a8a852ded7e553a18#checkov",
       "source": "devbox-search",
-      "version": "3.4.11",
+      "version": "3.4.14",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/3g84cha3q5fv9n4iyca28la78c20ia2r-checkov-3.4.11",
+              "path": "/nix/store/fldcs25ng1567j78d2nkc6krq5p04czp-checkov-3.4.14",
               "default": true
             },
             {
               "name": "dist",
-              "path": "/nix/store/3ahwpxz8xm9iqqx4n4qy2rcwikyq5c6g-checkov-3.4.11-dist"
+              "path": "/nix/store/vh8jrcqgy5mgjfqkxcdbdkdcsdqgw5nz-checkov-3.4.14-dist"
             }
           ],
-          "store_path": "/nix/store/3g84cha3q5fv9n4iyca28la78c20ia2r-checkov-3.4.11"
+          "store_path": "/nix/store/fldcs25ng1567j78d2nkc6krq5p04czp-checkov-3.4.14"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/4y4jzygpk3mngbb1ks9a0q0j33sws07q-checkov-3.4.11",
+              "path": "/nix/store/8ydkzw21ds0p95mxzrrxmnvj2fzl0y04-checkov-3.4.14",
               "default": true
             },
             {
               "name": "dist",
-              "path": "/nix/store/p0mphp3qy5g0gvfkv1nv50a0n3iydh2m-checkov-3.4.11-dist"
+              "path": "/nix/store/ikz61i3pnj3a3rq88knfxi0awg46bjnv-checkov-3.4.14-dist"
             }
           ],
-          "store_path": "/nix/store/4y4jzygpk3mngbb1ks9a0q0j33sws07q-checkov-3.4.11"
+          "store_path": "/nix/store/8ydkzw21ds0p95mxzrrxmnvj2fzl0y04-checkov-3.4.14"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/0xpd5r7kwm39ix4zdbc4fpl35lb5x840-checkov-3.4.11",
+              "path": "/nix/store/xq9kak0f13754vwc8i4wic7j4p2j825g-checkov-3.4.14",
               "default": true
             },
             {
               "name": "dist",
-              "path": "/nix/store/ivjzfvnh5d1bbpan3yx5rpbgwkmh7flw-checkov-3.4.11-dist"
+              "path": "/nix/store/c03wwn3d6bxry3il4ss1wvf9ari380x2-checkov-3.4.14-dist"
             }
           ],
-          "store_path": "/nix/store/0xpd5r7kwm39ix4zdbc4fpl35lb5x840-checkov-3.4.11"
+          "store_path": "/nix/store/xq9kak0f13754vwc8i4wic7j4p2j825g-checkov-3.4.14"
         }
       }
     },
@@ -524,41 +524,41 @@
         }
       }
     },
-    "trivy@0.76.2": {
-      "last_modified": "2026-11-22T18:15:35Z",
-      "resolved": "github:NixOS/nixpkgs/619c39f6eac5d1ed6b8f073a9414baf7034b2356#trivy",
+    "trivy@0.77.0": {
+      "last_modified": "2026-12-03T14:10:04Z",
+      "resolved": "github:NixOS/nixpkgs/9166c1c574e359658c018c4a8a852ded7e553a18#trivy",
       "source": "devbox-search",
-      "version": "0.76.2",
+      "version": "0.77.0",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/23r32r4vwqvw9zqnn2771lysxv4gvgga-trivy-0.76.2",
+              "path": "/nix/store/aal3vff2rpgswrir31h23rbnsr8vhsx7-trivy-0.77.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/23r32r4vwqvw9zqnn2771lysxv4gvgga-trivy-0.76.2"
+          "store_path": "/nix/store/aal3vff2rpgswrir31h23rbnsr8vhsx7-trivy-0.77.0"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/fhj3nnanbdrf0k53yzk9fa88xbb7gyb2-trivy-0.76.2",
+              "path": "/nix/store/qp5w8jx5fj8w7fr34ag1y4prkbmkkryd-trivy-0.77.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/fhj3nnanbdrf0k53yzk9fa88xbb7gyb2-trivy-0.76.2"
+          "store_path": "/nix/store/qp5w8jx5fj8w7fr34ag1y4prkbmkkryd-trivy-0.77.0"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/0sw1rsgfc77laf7y87n6m6xc05bvxsb3-trivy-0.76.2",
+              "path": "/nix/store/pbh1rf00i5si3jaqwv0iczqlim6dmjzz-trivy-0.77.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/0sw1rsgfc77laf7y87n6m6xc05bvxsb3-trivy-0.76.2"
+          "store_path": "/nix/store/pbh1rf00i5si3jaqwv0iczqlim6dmjzz-trivy-0.77.0"
         }
       }
     }
