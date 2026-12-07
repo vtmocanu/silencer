@@ -2,9 +2,9 @@
   "$schema": "https://raw.githubusercontent.com/jetify-com/devbox/0.16.0/.schema/devbox.schema.json",
   "packages": {
     "kics":      "2.1.21",
-    "checkov":   "3.4.11",
+    "checkov":   "3.4.14",
     "hadolint":  "2.15.1",
-    "trivy":     "0.76.2",
+    "trivy":     "0.77.0",
     "skopeo":    "1.25.2",
     "infisical": "0.45.14",
     "dive":      "0.13.1",
