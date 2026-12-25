@@ -6,7 +6,7 @@
     "hadolint":  "2.15.1",
     "trivy":     "0.77.0",
     "skopeo":    "1.25.2",
-    "infisical": "0.45.19",
+    "infisical": "0.45.22",
     "dive":      "0.13.1",
     "dockle": {
       "version":            "0.4.15",
