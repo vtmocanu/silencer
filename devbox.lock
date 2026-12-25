@@ -245,41 +245,41 @@
         }
       }
     },
-    "infisical@0.45.19": {
-      "last_modified": "2026-12-10T05:00:50Z",
-      "resolved": "github:NixOS/nixpkgs/aa994752b26810444f71141fd14eb427c0748824#infisical",
+    "infisical@0.45.22": {
+      "last_modified": "2026-12-24T13:03:40Z",
+      "resolved": "github:NixOS/nixpkgs/c6886d43ba48ee635b6fdd0959ce725b4d72efd2#infisical",
       "source": "devbox-search",
-      "version": "0.45.19",
+      "version": "0.45.22",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/l7ig0j70z58y6b7r1yn1clcn7jj46hmk-infisical-0.45.19",
+              "path": "/nix/store/dd32lz03m15ryiszsp9nzynz09jylfpx-infisical-0.45.22",
               "default": true
             }
           ],
-          "store_path": "/nix/store/l7ig0j70z58y6b7r1yn1clcn7jj46hmk-infisical-0.45.19"
+          "store_path": "/nix/store/dd32lz03m15ryiszsp9nzynz09jylfpx-infisical-0.45.22"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/1gr786hp333l8g0dz6cxnqcgmkdah8m2-infisical-0.45.19",
+              "path": "/nix/store/3a92kc7cz06kgj9l462dkq5phid26fcl-infisical-0.45.22",
               "default": true
             }
           ],
-          "store_path": "/nix/store/1gr786hp333l8g0dz6cxnqcgmkdah8m2-infisical-0.45.19"
+          "store_path": "/nix/store/3a92kc7cz06kgj9l462dkq5phid26fcl-infisical-0.45.22"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/cwgmbsn4rlljddbz9cifsyxjcnjs1fc7-infisical-0.45.19",
+              "path": "/nix/store/8qiycwxjpv2hncapzmyax6pss52shg8a-infisical-0.45.22",
               "default": true
             }
           ],
-          "store_path": "/nix/store/cwgmbsn4rlljddbz9cifsyxjcnjs1fc7-infisical-0.45.19"
+          "store_path": "/nix/store/8qiycwxjpv2hncapzmyax6pss52shg8a-infisical-0.45.22"
         }
       }
     },
